@@ -1,0 +1,5 @@
+System: Windows 10
+Docker: Desktop (WSL2 Backend)
+Database: PostgreSQL 15
+Odoo: Version 17 (Community)
+Network: Localhost (127.0.0.1:8069)
